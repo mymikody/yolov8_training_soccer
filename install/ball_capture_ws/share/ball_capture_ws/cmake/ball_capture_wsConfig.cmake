@@ -1,0 +1,1 @@
+/home/karen/ball_capture_ws/build/ball_capture_ws/ament_cmake_core/ball_capture_wsConfig.cmake

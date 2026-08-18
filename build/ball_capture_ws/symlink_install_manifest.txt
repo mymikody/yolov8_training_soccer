@@ -1,0 +1,17 @@
+/home/karen/ball_capture_ws/install/ball_capture_ws/lib/ball_capture_ws/image_capture_tool
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/config/capture.yaml
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ament_index/resource_index/package_run_dependencies/ball_capture_ws
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ament_index/resource_index/parent_prefix_path/ball_capture_ws
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/ament_prefix_path.sh
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/ament_prefix_path.dsv
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/path.sh
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/path.dsv
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.bash
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.sh
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.zsh
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.dsv
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/package.dsv
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ament_index/resource_index/packages/ball_capture_ws
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/cmake/ball_capture_wsConfig.cmake
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/cmake/ball_capture_wsConfig-version.cmake
+/home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/package.xml

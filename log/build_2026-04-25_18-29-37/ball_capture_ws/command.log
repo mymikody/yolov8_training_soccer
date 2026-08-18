@@ -1,0 +1,6 @@
+Invoking command in '/home/karen/ball_capture_ws/build/ball_capture_ws': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/karen/ball_capture_ws/src/ball_capture_ws -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karen/ball_capture_ws/install/ball_capture_ws
+Invoked command in '/home/karen/ball_capture_ws/build/ball_capture_ws' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/karen/ball_capture_ws/src/ball_capture_ws -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/karen/ball_capture_ws/install/ball_capture_ws
+Invoking command in '/home/karen/ball_capture_ws/build/ball_capture_ws': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/karen/ball_capture_ws/build/ball_capture_ws -- -j12 -l12
+Invoked command in '/home/karen/ball_capture_ws/build/ball_capture_ws' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/karen/ball_capture_ws/build/ball_capture_ws -- -j12 -l12
+Invoking command in '/home/karen/ball_capture_ws/build/ball_capture_ws': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/karen/ball_capture_ws/build/ball_capture_ws
+Invoked command in '/home/karen/ball_capture_ws/build/ball_capture_ws' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/karen/ball_capture_ws/build/ball_capture_ws

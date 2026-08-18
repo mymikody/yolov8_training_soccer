@@ -1,0 +1,10 @@
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/uninstall.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/ball_capture_ws_uninstall.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/image_capture_tool.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/test.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/edit_cache.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/rebuild_cache.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/list_install_components.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/install.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/install/local.dir
+/home/karen/ball_capture_ws/build/ball_capture_ws/CMakeFiles/install/strip.dir

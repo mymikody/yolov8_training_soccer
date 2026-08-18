@@ -1,0 +1,262 @@
+[0.000000] (-) TimerEvent: {}
+[0.001455] (ball_capture_ws) JobQueued: {'identifier': 'ball_capture_ws', 'dependencies': OrderedDict()}
+[0.001681] (ball_capture_ws) JobStarted: {'identifier': 'ball_capture_ws'}
+[0.011866] (ball_capture_ws) JobProgress: {'identifier': 'ball_capture_ws', 'progress': 'cmake'}
+[0.014308] (ball_capture_ws) Command: {'cmd': ['/usr/bin/cmake', '/home/karen/ball_capture_ws/src/ball_capture_ws', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/karen/ball_capture_ws/install/ball_capture_ws'], 'cwd': '/home/karen/ball_capture_ws/build/ball_capture_ws', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'karen'), ('GIT_ASKPASS', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/karen'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('REDBACKBOTS_CHECKOUT_DIR', '/workspaces/redbackbots'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-32241937-326a-44b0-845a-cfc62b359aa1.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'karen'), ('NAME', 'LEN'), ('WSL_INTEROP', '/run/WSL/1463_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/karen/.cargo/bin:/workspaces/redbackbots/Make/Common:/home/karen/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/karen/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/bin/remote-cli:/opt/ros/humble/bin:/home/karen/.cargo/bin:/workspaces/redbackbots/Make/Common:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/laure/AppData/Local/Programs/Microsoft VS Code:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.12.7-hotspot/bin:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/Docker/host/bin:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files/usbipd-win/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python314/Scripts/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python314/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Launcher/:/mnt/c/Program Files/Java/jdk-25/bin:/mnt/c/Users/laure/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/laure/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/laure/AppData/Roaming/npm:/mnt/c/Users/laure/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/laure/AppData/Local/Android/Sdk/platform-tools:/mnt/c/Users/laure/AppData/Local/Android/Sdk/emulator:/snap/bin:/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-d0f6c8c694912916.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/karen/.vscode-server/data/User/workspaceStorage/324dc041d1dbc259fbfefeee1e60ac44/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-781204c61b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/karen/ball_capture_ws/build/ball_capture_ws'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099615] (-) TimerEvent: {}
+[0.199948] (-) TimerEvent: {}
+[0.269132] (ball_capture_ws) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.300071] (-) TimerEvent: {}
+[0.400449] (-) TimerEvent: {}
+[0.500794] (-) TimerEvent: {}
+[0.601337] (-) TimerEvent: {}
+[0.619510] (ball_capture_ws) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.701433] (-) TimerEvent: {}
+[0.775906] (ball_capture_ws) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.780533] (ball_capture_ws) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.781377] (ball_capture_ws) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.782486] (ball_capture_ws) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.801555] (-) TimerEvent: {}
+[0.802594] (ball_capture_ws) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.901712] (-) TimerEvent: {}
+[0.984589] (ball_capture_ws) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.001844] (-) TimerEvent: {}
+[1.069858] (ball_capture_ws) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.101939] (-) TimerEvent: {}
+[1.113016] (ball_capture_ws) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.202019] (-) TimerEvent: {}
+[1.302369] (-) TimerEvent: {}
+[1.345716] (ball_capture_ws) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.354101] (ball_capture_ws) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.376106] (ball_capture_ws) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.399574] (ball_capture_ws) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.402487] (-) TimerEvent: {}
+[1.423676] (ball_capture_ws) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.489189] (ball_capture_ws) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.492711] (ball_capture_ws) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.502688] (-) TimerEvent: {}
+[1.603188] (-) TimerEvent: {}
+[1.703575] (-) TimerEvent: {}
+[1.804008] (-) TimerEvent: {}
+[1.904357] (-) TimerEvent: {}
+[2.004745] (-) TimerEvent: {}
+[2.105232] (-) TimerEvent: {}
+[2.205653] (-) TimerEvent: {}
+[2.306024] (-) TimerEvent: {}
+[2.406495] (-) TimerEvent: {}
+[2.506890] (-) TimerEvent: {}
+[2.607372] (-) TimerEvent: {}
+[2.707711] (-) TimerEvent: {}
+[2.808023] (-) TimerEvent: {}
+[2.908379] (-) TimerEvent: {}
+[2.953547] (ball_capture_ws) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[3.008565] (-) TimerEvent: {}
+[3.109110] (-) TimerEvent: {}
+[3.209495] (-) TimerEvent: {}
+[3.309901] (-) TimerEvent: {}
+[3.410320] (-) TimerEvent: {}
+[3.510681] (-) TimerEvent: {}
+[3.611013] (-) TimerEvent: {}
+[3.711321] (-) TimerEvent: {}
+[3.811641] (-) TimerEvent: {}
+[3.912143] (-) TimerEvent: {}
+[4.012483] (-) TimerEvent: {}
+[4.112866] (-) TimerEvent: {}
+[4.213219] (-) TimerEvent: {}
+[4.228644] (ball_capture_ws) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[4.313495] (-) TimerEvent: {}
+[4.413841] (-) TimerEvent: {}
+[4.514202] (-) TimerEvent: {}
+[4.614667] (-) TimerEvent: {}
+[4.715398] (-) TimerEvent: {}
+[4.815691] (-) TimerEvent: {}
+[4.916040] (-) TimerEvent: {}
+[5.016393] (-) TimerEvent: {}
+[5.117003] (-) TimerEvent: {}
+[5.217471] (-) TimerEvent: {}
+[5.317929] (-) TimerEvent: {}
+[5.418443] (-) TimerEvent: {}
+[5.518943] (-) TimerEvent: {}
+[5.619419] (-) TimerEvent: {}
+[5.719812] (-) TimerEvent: {}
+[5.820274] (-) TimerEvent: {}
+[5.920707] (-) TimerEvent: {}
+[6.021242] (-) TimerEvent: {}
+[6.121641] (-) TimerEvent: {}
+[6.222133] (-) TimerEvent: {}
+[6.322552] (-) TimerEvent: {}
+[6.423116] (-) TimerEvent: {}
+[6.523576] (-) TimerEvent: {}
+[6.623940] (-) TimerEvent: {}
+[6.724256] (-) TimerEvent: {}
+[6.824669] (-) TimerEvent: {}
+[6.925048] (-) TimerEvent: {}
+[7.025456] (-) TimerEvent: {}
+[7.125815] (-) TimerEvent: {}
+[7.226238] (-) TimerEvent: {}
+[7.326657] (-) TimerEvent: {}
+[7.427059] (-) TimerEvent: {}
+[7.527370] (-) TimerEvent: {}
+[7.627731] (-) TimerEvent: {}
+[7.728108] (-) TimerEvent: {}
+[7.828564] (-) TimerEvent: {}
+[7.898266] (ball_capture_ws) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[7.910350] (ball_capture_ws) StdoutLine: {'line': b'-- Looking for C++ include pthread.h\n'}
+[7.928906] (-) TimerEvent: {}
+[8.029295] (-) TimerEvent: {}
+[8.096686] (ball_capture_ws) StdoutLine: {'line': b'-- Looking for C++ include pthread.h - found\n'}
+[8.097126] (ball_capture_ws) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[8.129405] (-) TimerEvent: {}
+[8.229744] (-) TimerEvent: {}
+[8.253233] (ball_capture_ws) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[8.254205] (ball_capture_ws) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[8.329909] (-) TimerEvent: {}
+[8.337009] (ball_capture_ws) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[8.383313] (ball_capture_ws) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[8.399665] (ball_capture_ws) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[8.430043] (-) TimerEvent: {}
+[8.469047] (ball_capture_ws) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.483189] (ball_capture_ws) StdoutLine: {'line': b'-- Generating done\n'}
+[8.488238] (ball_capture_ws) StdoutLine: {'line': b'-- Build files have been written to: /home/karen/ball_capture_ws/build/ball_capture_ws\n'}
+[8.500600] (ball_capture_ws) CommandEnded: {'returncode': 0}
+[8.501658] (ball_capture_ws) JobProgress: {'identifier': 'ball_capture_ws', 'progress': 'build'}
+[8.503280] (ball_capture_ws) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/karen/ball_capture_ws/build/ball_capture_ws', '--', '-j12', '-l12'], 'cwd': '/home/karen/ball_capture_ws/build/ball_capture_ws', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'karen'), ('GIT_ASKPASS', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/karen'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('REDBACKBOTS_CHECKOUT_DIR', '/workspaces/redbackbots'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-32241937-326a-44b0-845a-cfc62b359aa1.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'karen'), ('NAME', 'LEN'), ('WSL_INTEROP', '/run/WSL/1463_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/karen/.cargo/bin:/workspaces/redbackbots/Make/Common:/home/karen/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/karen/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/bin/remote-cli:/opt/ros/humble/bin:/home/karen/.cargo/bin:/workspaces/redbackbots/Make/Common:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/laure/AppData/Local/Programs/Microsoft VS Code:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.12.7-hotspot/bin:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/Docker/host/bin:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files/usbipd-win/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python314/Scripts/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python314/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Launcher/:/mnt/c/Program Files/Java/jdk-25/bin:/mnt/c/Users/laure/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/laure/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/laure/AppData/Roaming/npm:/mnt/c/Users/laure/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/laure/AppData/Local/Android/Sdk/platform-tools:/mnt/c/Users/laure/AppData/Local/Android/Sdk/emulator:/snap/bin:/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-d0f6c8c694912916.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/karen/.vscode-server/data/User/workspaceStorage/324dc041d1dbc259fbfefeee1e60ac44/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-781204c61b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/karen/ball_capture_ws/build/ball_capture_ws'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[8.530213] (-) TimerEvent: {}
+[8.561153] (ball_capture_ws) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/image_capture_tool.dir/src/ImageCaptureTool.cpp.o\x1b[0m\n'}
+[8.630363] (-) TimerEvent: {}
+[8.730931] (-) TimerEvent: {}
+[8.831380] (-) TimerEvent: {}
+[8.931889] (-) TimerEvent: {}
+[9.032249] (-) TimerEvent: {}
+[9.132634] (-) TimerEvent: {}
+[9.233134] (-) TimerEvent: {}
+[9.333646] (-) TimerEvent: {}
+[9.434012] (-) TimerEvent: {}
+[9.534364] (-) TimerEvent: {}
+[9.634717] (-) TimerEvent: {}
+[9.735264] (-) TimerEvent: {}
+[9.835598] (-) TimerEvent: {}
+[9.936246] (-) TimerEvent: {}
+[10.036680] (-) TimerEvent: {}
+[10.137082] (-) TimerEvent: {}
+[10.237467] (-) TimerEvent: {}
+[10.337868] (-) TimerEvent: {}
+[10.438469] (-) TimerEvent: {}
+[10.538807] (-) TimerEvent: {}
+[10.639302] (-) TimerEvent: {}
+[10.739669] (-) TimerEvent: {}
+[10.840100] (-) TimerEvent: {}
+[10.940638] (-) TimerEvent: {}
+[11.040988] (-) TimerEvent: {}
+[11.141369] (-) TimerEvent: {}
+[11.241765] (-) TimerEvent: {}
+[11.342156] (-) TimerEvent: {}
+[11.442648] (-) TimerEvent: {}
+[11.543190] (-) TimerEvent: {}
+[11.643616] (-) TimerEvent: {}
+[11.743978] (-) TimerEvent: {}
+[11.844470] (-) TimerEvent: {}
+[11.944834] (-) TimerEvent: {}
+[12.045349] (-) TimerEvent: {}
+[12.145832] (-) TimerEvent: {}
+[12.246331] (-) TimerEvent: {}
+[12.346777] (-) TimerEvent: {}
+[12.447143] (-) TimerEvent: {}
+[12.547662] (-) TimerEvent: {}
+[12.648250] (-) TimerEvent: {}
+[12.748760] (-) TimerEvent: {}
+[12.849400] (-) TimerEvent: {}
+[12.950313] (-) TimerEvent: {}
+[13.050812] (-) TimerEvent: {}
+[13.151308] (-) TimerEvent: {}
+[13.251842] (-) TimerEvent: {}
+[13.352426] (-) TimerEvent: {}
+[13.452890] (-) TimerEvent: {}
+[13.553326] (-) TimerEvent: {}
+[13.653998] (-) TimerEvent: {}
+[13.754518] (-) TimerEvent: {}
+[13.855098] (-) TimerEvent: {}
+[13.955515] (-) TimerEvent: {}
+[14.056024] (-) TimerEvent: {}
+[14.156479] (-) TimerEvent: {}
+[14.257021] (-) TimerEvent: {}
+[14.357342] (-) TimerEvent: {}
+[14.457706] (-) TimerEvent: {}
+[14.558044] (-) TimerEvent: {}
+[14.658478] (-) TimerEvent: {}
+[14.758950] (-) TimerEvent: {}
+[14.859313] (-) TimerEvent: {}
+[14.959705] (-) TimerEvent: {}
+[15.060054] (-) TimerEvent: {}
+[15.160428] (-) TimerEvent: {}
+[15.260767] (-) TimerEvent: {}
+[15.361148] (-) TimerEvent: {}
+[15.461536] (-) TimerEvent: {}
+[15.561983] (-) TimerEvent: {}
+[15.662459] (-) TimerEvent: {}
+[15.762802] (-) TimerEvent: {}
+[15.863155] (-) TimerEvent: {}
+[15.963489] (-) TimerEvent: {}
+[16.063833] (-) TimerEvent: {}
+[16.164183] (-) TimerEvent: {}
+[16.264588] (-) TimerEvent: {}
+[16.364939] (-) TimerEvent: {}
+[16.465283] (-) TimerEvent: {}
+[16.565608] (-) TimerEvent: {}
+[16.666093] (-) TimerEvent: {}
+[16.766545] (-) TimerEvent: {}
+[16.866861] (-) TimerEvent: {}
+[16.967371] (-) TimerEvent: {}
+[17.067779] (-) TimerEvent: {}
+[17.168276] (-) TimerEvent: {}
+[17.268677] (-) TimerEvent: {}
+[17.369124] (-) TimerEvent: {}
+[17.469599] (-) TimerEvent: {}
+[17.570042] (-) TimerEvent: {}
+[17.670599] (-) TimerEvent: {}
+[17.770952] (-) TimerEvent: {}
+[17.871276] (-) TimerEvent: {}
+[17.971681] (-) TimerEvent: {}
+[18.072038] (-) TimerEvent: {}
+[18.172631] (-) TimerEvent: {}
+[18.273031] (-) TimerEvent: {}
+[18.373456] (-) TimerEvent: {}
+[18.473907] (-) TimerEvent: {}
+[18.574378] (-) TimerEvent: {}
+[18.674877] (-) TimerEvent: {}
+[18.775411] (-) TimerEvent: {}
+[18.875893] (-) TimerEvent: {}
+[18.898609] (ball_capture_ws) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable image_capture_tool\x1b[0m\n'}
+[18.976008] (-) TimerEvent: {}
+[19.076344] (-) TimerEvent: {}
+[19.176665] (-) TimerEvent: {}
+[19.277001] (-) TimerEvent: {}
+[19.377373] (-) TimerEvent: {}
+[19.477734] (-) TimerEvent: {}
+[19.502124] (ball_capture_ws) StdoutLine: {'line': b'[100%] Built target image_capture_tool\n'}
+[19.510849] (ball_capture_ws) CommandEnded: {'returncode': 0}
+[19.512045] (ball_capture_ws) JobProgress: {'identifier': 'ball_capture_ws', 'progress': 'install'}
+[19.518712] (ball_capture_ws) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/karen/ball_capture_ws/build/ball_capture_ws'], 'cwd': '/home/karen/ball_capture_ws/build/ball_capture_ws', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'karen'), ('GIT_ASKPASS', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/karen'), ('TERM_PROGRAM_VERSION', '1.116.0'), ('REDBACKBOTS_CHECKOUT_DIR', '/workspaces/redbackbots'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-32241937-326a-44b0-845a-cfc62b359aa1.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'karen'), ('NAME', 'LEN'), ('WSL_INTEROP', '/run/WSL/1463_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/karen/.cargo/bin:/workspaces/redbackbots/Make/Common:/home/karen/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/karen/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/karen/.vscode-server/bin/560a9dba96f961efea7b1612916f89e5d5d4d679/bin/remote-cli:/opt/ros/humble/bin:/home/karen/.cargo/bin:/workspaces/redbackbots/Make/Common:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/laure/AppData/Local/Programs/Microsoft VS Code:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files/Eclipse Adoptium/jdk-17.0.12.7-hotspot/bin:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files/nodejs/:/Docker/host/bin:/mnt/c/Program Files/Cloudflare/Cloudflare WARP/:/mnt/c/Program Files/usbipd-win/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python314/Scripts/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Python314/:/mnt/c/Users/laure/AppData/Local/Programs/Python/Launcher/:/mnt/c/Program Files/Java/jdk-25/bin:/mnt/c/Users/laure/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/laure/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/laure/AppData/Roaming/npm:/mnt/c/Users/laure/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/laure/AppData/Local/Android/Sdk/platform-tools:/mnt/c/Users/laure/AppData/Local/Android/Sdk/emulator:/snap/bin:/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/karen/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-d0f6c8c694912916.txt'), ('LANG', 'C.UTF-8'), ('PYTHONSTARTUP', '/home/karen/.vscode-server/data/User/workspaceStorage/324dc041d1dbc259fbfefeee1e60ac44/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-781204c61b.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/karen/ball_capture_ws/build/ball_capture_ws'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[19.523691] (ball_capture_ws) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[19.523847] (ball_capture_ws) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[19.524613] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/lib/ball_capture_ws/image_capture_tool\n'}
+[19.532118] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/config/capture.yaml\n'}
+[19.538961] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ament_index/resource_index/package_run_dependencies/ball_capture_ws\n'}
+[19.545328] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ament_index/resource_index/parent_prefix_path/ball_capture_ws\n'}
+[19.552357] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/ament_prefix_path.sh\n'}
+[19.558459] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/ament_prefix_path.dsv\n'}
+[19.564499] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/path.sh\n'}
+[19.570186] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/environment/path.dsv\n'}
+[19.575999] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.bash\n'}
+[19.577910] (-) TimerEvent: {}
+[19.583080] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.sh\n'}
+[19.589338] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.zsh\n'}
+[19.595573] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/local_setup.dsv\n'}
+[19.602526] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/package.dsv\n'}
+[19.608700] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ament_index/resource_index/packages/ball_capture_ws\n'}
+[19.615324] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/cmake/ball_capture_wsConfig.cmake\n'}
+[19.621354] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/cmake/ball_capture_wsConfig-version.cmake\n'}
+[19.627490] (ball_capture_ws) StdoutLine: {'line': b'-- Symlinking: /home/karen/ball_capture_ws/install/ball_capture_ws/share/ball_capture_ws/package.xml\n'}
+[19.635459] (ball_capture_ws) CommandEnded: {'returncode': 0}
+[19.652208] (ball_capture_ws) JobEnded: {'identifier': 'ball_capture_ws', 'rc': 0}
+[19.652532] (-) EventReactorShutdown: {}

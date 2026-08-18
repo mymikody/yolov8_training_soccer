@@ -1,0 +1,7 @@
+image_topic: "/StereoNetNode/rectified_image"
+
+save_directory: "/mnt/c/Users/laure/redbackbots_personal/ball_training/ball_dataset/images/raw"
+
+display: true
+save_key: 32        # SPACE key
+quit_key: 113       # 'q'
